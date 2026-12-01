@@ -1,5 +1,3 @@
-Chào Đạt, hạn nộp là 00:00 ngày 02/12, tức là tối nay, nên mình đã soạn sẵn phần nội dung chữ để bạn dán thẳng vào FigJam. Mình không tạo được link FigJam, nên phần vẽ bạn tự dựng theo thông số bên dưới.
-
 1. Thông số khung vẽ
 
 Khung: 1440px, lề 80px, rãnh 24px, 12 cột. Vùng nội dung là 1280px nên mỗi cột rộng khoảng 84,67px. Trong Figma/FigJam, cài Layout grid: Columns, count 12, gutter 24, margin 80.
